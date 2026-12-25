@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "eternalcold",
+  "version": "1.0.0",
+  "name": "Вечный холод",
+  "environment": "*",
+  "entrypoints": { "main": ["ec.EternalCold"], "client": ["ec.Wind"] },
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "fabric-api": "*" }
+}
